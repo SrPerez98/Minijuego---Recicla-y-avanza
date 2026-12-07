@@ -31,3 +31,7 @@ Phase 5 contributions – Joseph Andrés Núñez Padilla.
 Role: Producer and Sound Designer.
 What I did:
 My primary contribution involved reviewing and refining the sound effects for *Eco-Guardian*. I evaluated the 16 previously selected sounds, replaced those that did not align with the theme, and incorporated new effects to complement the actions within the game. Furthermore, I helped enhance the auditory experience and atmosphere, ensuring that the sounds were more consistent with the game’s mechanics and its environmental theme.
+
+<img width="850" height="787" alt="Captura de pantalla 2026-12-07 020951" src="https://github.com/user-attachments/assets/c85c056b-5841-4bf5-811b-d892fc1b2d88" />
+
+<img width="1341" height="662" alt="Captura de pantalla 2026-12-07 021124" src="https://github.com/user-attachments/assets/445ce099-d157-4c3d-aa75-598635eb7879" />
