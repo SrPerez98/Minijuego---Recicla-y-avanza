@@ -86,7 +86,8 @@ I learned how to integrate various Unity systems, working with scripts, prefabs,
 
 **Player Controller**
 
-https://app.notion.com/p/Team-Roles-Individual-Reflections-42e4ea97f28580e5a162c2825a79e611?source=copy_link#42f4ea97f285806692dadb4aa4681085
+<img width="580" height="831" alt="image" src="https://github.com/user-attachments/assets/c2d7ff15-2575-4063-b322-dc08957d0b0c" />
+
 
 **Boss Controller**
 
