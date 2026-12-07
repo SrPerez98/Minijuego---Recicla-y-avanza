@@ -1,0 +1,34 @@
+Todas las dimensiones son pixeles nativos (1x). No redimensionar arbitrariamente.
+
+Buttons/Button_Plate_Hover.png                          32x24
+Buttons/Button_Plate_Normal.png                         32x24
+Buttons/Button_Plate_Pressed.png                        32x24
+Buttons/Continue_Chevron_Hover.png                      16x16
+Buttons/Continue_Chevron_Normal.png                     16x16
+Buttons/Continue_Chevron_Pressed.png                    16x16
+Buttons/Next_Arrow_Hover.png                            16x16
+Buttons/Next_Arrow_Normal.png                           16x16
+Buttons/Next_Arrow_Pressed.png                          16x16
+Buttons/Previous_Arrow_Hover.png                        16x16
+Buttons/Previous_Arrow_Normal.png                       16x16
+Buttons/Previous_Arrow_Pressed.png                      16x16
+Category_Icon.png                                       48x48
+Correct_Icon.png                                        16x16
+Decor/Category_Badge.png                                32x32
+Decor/Decor_Divider_32x4.png                            32x4
+Decor/Decor_Example_Slot_30.png                         30x30
+Decor/Decor_Goo_Drip_A.png                              24x20
+Decor/Decor_Goo_Drip_B.png                              24x20
+Decor/Decor_Goo_Drip_C.png                              24x20
+Decor/Decor_Icon_Slot_56.png                            56x56
+Incorrect_Icon.png                                      16x16
+Panel_Background.png                                    266x190
+Waste_Examples/Organic_Apple_Core.png                   24x24
+Waste_Examples/Organic_Banana_Peel.png                  24x24
+Waste_Examples/Organic_Egg_Shell.png                    24x24
+Waste_Examples/Organic_Fish_Bone.png                    24x24
+Waste_Examples/Organic_Melon_Slice.png                  24x24
+Organic_Waste_UI_Atlas.png                              512x244
+
+Las carpetas Recyclable y NonRecyclable tienen exactamente los mismos nombres y dimensiones.
+Atlas: ver Asset_Inventory.csv y los *_Rects.csv (coordenadas de cada sprite).
