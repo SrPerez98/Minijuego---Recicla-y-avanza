@@ -82,7 +82,7 @@ Each member documented their individual work in their own folder inside `Docs/` 
 Generative AI tools were used ethically and declared. The tool, version, prompts, generated results and manual modifications are documented in the AI Usage Declaration included in the `Docs/Diseno` folder.
 
 ## Version
-**v2.0**
+**v3.0**
 
 ---
 
