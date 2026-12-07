@@ -20,13 +20,16 @@ public class MeleeEnemy : MonoBehaviour
 
     private void Awake()
     {
+        // Gets the Rigidbody used for enemy movement.
         rb = GetComponent<Rigidbody2D>();
 
+        // Finds the Animator if it was not assigned manually.
         if (enemyAnimator == null)
         {
             enemyAnimator = GetComponentInChildren<Animator>();
         }
 
+        // Finds the SpriteRenderer used to flip the enemy sprite.
         if (enemySpriteRenderer == null)
         {
             enemySpriteRenderer = GetComponentInChildren<SpriteRenderer>();
@@ -35,6 +38,7 @@ public class MeleeEnemy : MonoBehaviour
 
     private void Start()
     {
+        // Finds the player using the Player tag.
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
 
         if (playerObject != null)
@@ -45,6 +49,7 @@ public class MeleeEnemy : MonoBehaviour
 
     private void Update()
     {
+        // Reduces the attack cooldown timer.
         if (attackCooldownTimer > 0f)
         {
             attackCooldownTimer -= Time.deltaTime;
@@ -55,15 +60,18 @@ public class MeleeEnemy : MonoBehaviour
 
     private void FixedUpdate()
     {
+        // Stops the enemy if the player cannot be found.
         if (player == null)
         {
             rb.linearVelocity = Vector2.zero;
             return;
         }
 
+        // Calculates the direction from the enemy to the player.
         Vector2 direction =
             (player.position - transform.position).normalized;
 
+        // Moves the enemy toward the player.
         rb.linearVelocity = direction * moveSpeed;
 
         UpdateFacingDirection(direction);
@@ -76,6 +84,7 @@ public class MeleeEnemy : MonoBehaviour
             return;
         }
 
+        // Checks if the enemy is currently moving.
         bool isMoving =
             rb != null &&
             rb.linearVelocity.sqrMagnitude > 0.01f;
@@ -90,6 +99,7 @@ public class MeleeEnemy : MonoBehaviour
             return;
         }
 
+        // Flips the sprite depending on the movement direction.
         if (direction.x > 0.01f)
         {
             enemySpriteRenderer.flipX = false;
@@ -102,11 +112,13 @@ public class MeleeEnemy : MonoBehaviour
 
     private void OnCollisionStay2D(Collision2D collision)
     {
+        // Prevents the enemy from attacking before the cooldown ends.
         if (attackCooldownTimer > 0f)
         {
             return;
         }
 
+        // Checks if the object in contact is the player.
         PlayerHealth playerHealth =
             collision.gameObject.GetComponentInParent<PlayerHealth>();
 
@@ -115,13 +127,16 @@ public class MeleeEnemy : MonoBehaviour
             return;
         }
 
+        // Plays the attack animation.
         if (enemyAnimator != null)
         {
             enemyAnimator.SetTrigger("Attack");
         }
 
+        // Applies damage to the player.
         playerHealth.TakeDamage(damage);
 
+        // Restarts the attack cooldown.
         attackCooldownTimer = attackCooldown;
     }
 }

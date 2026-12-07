@@ -7,9 +7,9 @@ public class WasteSpawner : MonoBehaviour
     [SerializeField] private GameObject[] badWastePrefabs;
 
     [Header("Spawn Settings")]
-    [SerializeField] private float spawnInterval = 2f;
-    [SerializeField] private int maxWasteOnScreen = 20;
-    [SerializeField, Range(0f, 1f)] private float goodWasteChance = 0.7f;
+    [SerializeField] private float spawnInterval = 1.6f;
+    [SerializeField] private int maxWasteOnScreen = 24;
+    [SerializeField, Range(0f, 1f)] private float goodWasteChance = 0.55f;
 
     [Header("Arena Limits")]
     [SerializeField] private float horizontalLimit = 7.5f;
@@ -20,14 +20,20 @@ public class WasteSpawner : MonoBehaviour
 
     private void Start()
     {
+        // Prepares the spawner when the level starts.
         ResetSpawner();
     }
 
     private void Update()
     {
+        // Reduces the time until the next waste object appears.
         spawnTimer -= Time.deltaTime;
 
-        if (spawnTimer <= 0f && currentWasteCount < maxWasteOnScreen)
+        // Spawns waste if the timer is ready and the limit was not reached.
+        if (
+            spawnTimer <= 0f &&
+            currentWasteCount < maxWasteOnScreen
+        )
         {
             SpawnWaste();
             spawnTimer = spawnInterval;
@@ -36,36 +42,64 @@ public class WasteSpawner : MonoBehaviour
 
     private void SpawnWaste()
     {
-        Vector2 spawnPosition = new Vector2(
-            Random.Range(-horizontalLimit, horizontalLimit),
-            Random.Range(-verticalLimit, verticalLimit)
-        );
+        // Chooses a random position inside the arena limits.
+        Vector2 spawnPosition =
+            new Vector2(
+                Random.Range(
+                    -horizontalLimit,
+                    horizontalLimit
+                ),
+                Random.Range(
+                    -verticalLimit,
+                    verticalLimit
+                )
+            );
 
         GameObject selectedPrefab = null;
 
-        bool spawnGoodWaste = Random.value <= goodWasteChance;
+        // Decides if the next object will be good or bad waste.
+        bool spawnGoodWaste =
+            Random.value <= goodWasteChance;
 
         if (spawnGoodWaste)
         {
-            if (goodWastePrefabs == null || goodWastePrefabs.Length == 0)
+            // Stops if there are no good waste prefabs assigned.
+            if (
+                goodWastePrefabs == null ||
+                goodWastePrefabs.Length == 0
+            )
             {
                 return;
             }
 
-            int randomIndex = Random.Range(0, goodWastePrefabs.Length);
+            int randomIndex =
+                Random.Range(
+                    0,
+                    goodWastePrefabs.Length
+                );
 
-            selectedPrefab = goodWastePrefabs[randomIndex];
+            selectedPrefab =
+                goodWastePrefabs[randomIndex];
         }
         else
         {
-            if (badWastePrefabs == null || badWastePrefabs.Length == 0)
+            // Stops if there are no bad waste prefabs assigned.
+            if (
+                badWastePrefabs == null ||
+                badWastePrefabs.Length == 0
+            )
             {
                 return;
             }
 
-            int randomIndex = Random.Range(0, badWastePrefabs.Length);
+            int randomIndex =
+                Random.Range(
+                    0,
+                    badWastePrefabs.Length
+                );
 
-            selectedPrefab = badWastePrefabs[randomIndex];
+            selectedPrefab =
+                badWastePrefabs[randomIndex];
         }
 
         if (selectedPrefab == null)
@@ -73,12 +107,15 @@ public class WasteSpawner : MonoBehaviour
             return;
         }
 
-        GameObject spawnedWaste = Instantiate(
-            selectedPrefab,
-            spawnPosition,
-            Quaternion.identity
-        );
+        // Creates the selected waste object in the arena.
+        GameObject spawnedWaste =
+            Instantiate(
+                selectedPrefab,
+                spawnPosition,
+                Quaternion.identity
+            );
 
+        // Gives the collectible a reference to this spawner.
         CollectibleItem collectible =
             spawnedWaste.GetComponent<CollectibleItem>();
 
@@ -87,27 +124,39 @@ public class WasteSpawner : MonoBehaviour
             collectible.SetSpawner(this);
         }
 
+        // Updates the number of waste objects currently active.
         currentWasteCount++;
     }
 
     public void NotifyWasteCollected()
     {
+        // Reduces the active waste count when an object is removed.
         currentWasteCount--;
 
+        // Prevents the counter from becoming negative.
         if (currentWasteCount < 0)
         {
             currentWasteCount = 0;
         }
     }
 
-    public void IncreaseGoodWasteChance(float amount)
+    public void IncreaseGoodWasteChance(
+        float amount
+    )
     {
+        // Increases the probability of spawning good waste.
         goodWasteChance += amount;
-        goodWasteChance = Mathf.Clamp01(goodWasteChance);
+
+        // Keeps the probability between 0 and 1.
+        goodWasteChance =
+            Mathf.Clamp01(
+                goodWasteChance
+            );
     }
 
     public void ResetSpawner()
     {
+        // Restores the spawner values for a new round.
         currentWasteCount = 0;
         spawnTimer = spawnInterval;
         enabled = true;

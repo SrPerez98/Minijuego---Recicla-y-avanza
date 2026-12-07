@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3782646944676238096, guid: d49a34e54286ad64c99fae34ddcd67b5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3782646944676238096, guid: d49a34e54286ad64c99fae34ddcd67b5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 3782646944676238096, guid: d49a34e54286ad64c99fae34ddcd67b5, type: 3}
       propertyPath: m_LocalScale.z
@@ -75,7 +75,7 @@ PrefabInstance:
     - target: {fileID: 9103575143490251910, guid: d49a34e54286ad64c99fae34ddcd67b5, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 2b0ca387fc3479d42b41c05b4d8acbee, type: 3}
+      objectReference: {fileID: -1688411060326053817, guid: 0fc07d85a6084c245a534ee7093e877b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

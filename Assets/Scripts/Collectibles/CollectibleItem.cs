@@ -31,8 +31,10 @@ public class CollectibleItem : MonoBehaviour
 
     private void Start()
     {
+        // Starts the lifetime timer for this collectible.
         lifetimeTimer = lifetime;
 
+        // Finds the managers and player used by the collectible.
         collectionManager =
             FindAnyObjectByType<
                 CollectionManager
@@ -57,6 +59,7 @@ public class CollectibleItem : MonoBehaviour
 
     private void Update()
     {
+        // Updates magnet movement and collectible lifetime.
         HandleMagnet();
         HandleLifetime();
     }
@@ -65,11 +68,13 @@ public class CollectibleItem : MonoBehaviour
         WasteSpawner spawner
     )
     {
+        // Saves the spawner that created this collectible.
         wasteSpawner = spawner;
     }
 
     private void HandleLifetime()
     {
+        // Stops the timer if the collectible is already being removed.
         if (isBeingDestroyed)
         {
             return;
@@ -77,6 +82,7 @@ public class CollectibleItem : MonoBehaviour
 
         lifetimeTimer -= Time.deltaTime;
 
+        // Removes the collectible when its lifetime reaches zero.
         if (lifetimeTimer <= 0f)
         {
             ExpireCollectible();
@@ -92,6 +98,7 @@ public class CollectibleItem : MonoBehaviour
 
         isBeingDestroyed = true;
 
+        // Updates the spawner count before destroying the object.
         if (wasteSpawner != null)
         {
             wasteSpawner
@@ -103,6 +110,7 @@ public class CollectibleItem : MonoBehaviour
 
     private void HandleMagnet()
     {
+        // The magnet only affects good waste.
         if (wasteType != WasteType.Good)
         {
             return;
@@ -119,6 +127,7 @@ public class CollectibleItem : MonoBehaviour
         float magnetRadius =
             playerController.MagnetRadius;
 
+        // Stops if the player does not have a magnet upgrade.
         if (magnetRadius <= 0f)
         {
             return;
@@ -130,6 +139,7 @@ public class CollectibleItem : MonoBehaviour
                 playerTransform.position
             );
 
+        // Moves the collectible toward the player when it enters the magnet range.
         if (distance <= magnetRadius)
         {
             transform.position =
@@ -146,11 +156,13 @@ public class CollectibleItem : MonoBehaviour
         Collider2D other
     )
     {
+        // Prevents the collectible from being processed twice.
         if (isBeingDestroyed)
         {
             return;
         }
 
+        // Only the player can collect the object.
         if (!other.CompareTag("Player"))
         {
             return;
@@ -172,6 +184,7 @@ public class CollectibleItem : MonoBehaviour
 
         if (wasteType == WasteType.Good)
         {
+            // Good waste increases the collection progress.
             collectionManager
                 .AddCollection(
                     collectionValue
@@ -191,6 +204,7 @@ public class CollectibleItem : MonoBehaviour
         }
         else
         {
+            // Bad waste reduces the collection progress.
             collectionManager
                 .RemoveCollection(
                     collectionValue
@@ -209,6 +223,7 @@ public class CollectibleItem : MonoBehaviour
             );
         }
 
+        // Updates the amount of waste currently active in the scene.
         if (wasteSpawner != null)
         {
             wasteSpawner

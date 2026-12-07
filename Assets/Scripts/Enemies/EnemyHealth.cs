@@ -25,13 +25,16 @@ public class EnemyHealth : MonoBehaviour
 
     private void Awake()
     {
+        // Sets the enemy health to its maximum value.
         currentHealth = maxHealth;
 
+        // Finds the Animator if it was not assigned manually.
         if (enemyAnimator == null)
         {
             enemyAnimator = GetComponentInChildren<Animator>();
         }
 
+        // Finds the AudioSource attached to the enemy.
         if (audioSource == null)
         {
             audioSource = GetComponent<AudioSource>();
@@ -40,20 +43,24 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
+        // Prevents damage after the enemy has died.
         if (isDead)
         {
             return;
         }
 
+        // Reduces health and prevents negative values.
         currentHealth -= damage;
         currentHealth = Mathf.Max(currentHealth, 0);
 
+        // Starts the death sequence when health reaches zero.
         if (currentHealth <= 0)
         {
             StartCoroutine(Die());
             return;
         }
 
+        // Plays the hurt animation if the enemy survives.
         if (enemyAnimator != null)
         {
             enemyAnimator.SetTrigger("Hurt");
@@ -62,6 +69,7 @@ public class EnemyHealth : MonoBehaviour
 
     private IEnumerator Die()
     {
+        // Prevents the death sequence from running more than once.
         if (isDead)
         {
             yield break;
@@ -69,6 +77,7 @@ public class EnemyHealth : MonoBehaviour
 
         isDead = true;
 
+        // Disables melee enemy behavior after death.
         MeleeEnemy meleeEnemy = GetComponent<MeleeEnemy>();
 
         if (meleeEnemy != null)
@@ -76,6 +85,7 @@ public class EnemyHealth : MonoBehaviour
             meleeEnemy.enabled = false;
         }
 
+        // Disables ranged enemy behavior after death.
         RangedEnemy rangedEnemy = GetComponent<RangedEnemy>();
 
         if (rangedEnemy != null)
@@ -83,6 +93,7 @@ public class EnemyHealth : MonoBehaviour
             rangedEnemy.enabled = false;
         }
 
+        // Stops the enemy movement.
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
 
         if (rb != null)
@@ -90,6 +101,7 @@ public class EnemyHealth : MonoBehaviour
             rb.linearVelocity = Vector2.zero;
         }
 
+        // Stops active animations and plays the death animation.
         if (enemyAnimator != null)
         {
             enemyAnimator.ResetTrigger("Attack");
@@ -98,11 +110,13 @@ public class EnemyHealth : MonoBehaviour
             enemyAnimator.SetTrigger("Death");
         }
 
+        // Plays the enemy death sound.
         if (audioSource != null && deathClip != null)
         {
             audioSource.PlayOneShot(deathClip);
         }
 
+        // Waits for the animation before removing the enemy.
         yield return new WaitForSeconds(deathAnimationDuration);
 
         Destroy(gameObject);

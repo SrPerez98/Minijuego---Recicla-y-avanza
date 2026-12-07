@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: a5f7c0eda537e8446b608fda19108c15
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6720837584750268846
+    second: NonRecyclable_Waste_UI_Atlas_0
+  - first:
+      213: 5292050650085174343
+    second: NonRecyclable_Waste_UI_Atlas_1
+  - first:
+      213: 1671940796260189984
+    second: NonRecyclable_Waste_UI_Atlas_2
+  - first:
+      213: -4703335776927413246
+    second: NonRecyclable_Waste_UI_Atlas_3
+  - first:
+      213: -4137966656538990721
+    second: NonRecyclable_Waste_UI_Atlas_4
+  - first:
+      213: -1066071187848337807
+    second: NonRecyclable_Waste_UI_Atlas_5
+  - first:
+      213: 6626679508707670440
+    second: NonRecyclable_Waste_UI_Atlas_6
+  - first:
+      213: -6633939388196823780
+    second: NonRecyclable_Waste_UI_Atlas_7
+  - first:
+      213: -1056665314843461882
+    second: NonRecyclable_Waste_UI_Atlas_8
+  - first:
+      213: 8930096002872283630
+    second: NonRecyclable_Waste_UI_Atlas_9
+  - first:
+      213: -7981875720817102713
+    second: NonRecyclable_Waste_UI_Atlas_10
+  - first:
+      213: -5554647613541181142
+    second: NonRecyclable_Waste_UI_Atlas_11
+  - first:
+      213: -2131701100275816518
+    second: NonRecyclable_Waste_UI_Atlas_12
+  - first:
+      213: 9182020705343449987
+    second: NonRecyclable_Waste_UI_Atlas_13
+  - first:
+      213: 1610877698014132615
+    second: NonRecyclable_Waste_UI_Atlas_14
+  - first:
+      213: 6117911592762875021
+    second: NonRecyclable_Waste_UI_Atlas_15
+  - first:
+      213: 6648491493302829233
+    second: NonRecyclable_Waste_UI_Atlas_16
+  - first:
+      213: 5213485822875954173
+    second: NonRecyclable_Waste_UI_Atlas_17
+  - first:
+      213: -7499966531062637999
+    second: NonRecyclable_Waste_UI_Atlas_18
+  - first:
+      213: -3674425189735829638
+    second: NonRecyclable_Waste_UI_Atlas_19
+  - first:
+      213: 7573261686484226915
+    second: NonRecyclable_Waste_UI_Atlas_20
+  - first:
+      213: -5714552799052637122
+    second: NonRecyclable_Waste_UI_Atlas_21
+  - first:
+      213: -6665396789687982127
+    second: NonRecyclable_Waste_UI_Atlas_22
+  - first:
+      213: 7269622222942218682
+    second: NonRecyclable_Waste_UI_Atlas_23
+  - first:
+      213: 8091422995755530257
+    second: NonRecyclable_Waste_UI_Atlas_24
+  - first:
+      213: 8518662004215510016
+    second: NonRecyclable_Waste_UI_Atlas_25
+  - first:
+      213: 3972713406278353369
+    second: NonRecyclable_Waste_UI_Atlas_26
+  - first:
+      213: 64797133211925327
+    second: NonRecyclable_Waste_UI_Atlas_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 51
+        width: 268
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea15220cc26354d50800000000000000
+      internalID: 6720837584750268846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 185
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ca3bb1704217940800000000000000
+      internalID: 5292050650085174343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 196
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027829ebb4de33710800000000000000
+      internalID: 1671940796260189984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 209
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c0bdcb7056abeb0800000000000000
+      internalID: -4703335776927413246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 211
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f772590ff3df296c0800000000000000
+      internalID: -4137966656538990721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 218
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176650727ed8431f0800000000000000
+      internalID: -1066071187848337807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 24
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a971ec47e1b6fb50800000000000000
+      internalID: 6626679508707670440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 24
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d5e0946438fe3a0800000000000000
+      internalID: -6633939388196823780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 24
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607774e9e78f551f0800000000000000
+      internalID: -1056665314843461882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 24
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1965d30031eeb70800000000000000
+      internalID: 8930096002872283630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 24
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780b16b525eaa3190800000000000000
+      internalID: -7981875720817102713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 24
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29186edc6de9e2b0800000000000000
+      internalID: -5554647613541181142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 25
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab720ceb42daa62e0800000000000000
+      internalID: -2131701100275816518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 30
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b274ede271d6f70800000000000000
+      internalID: 9182020705343449987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 29
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7893bb64bbcfa5610800000000000000
+      internalID: 1610877698014132615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 28
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c10e5fd2037e450800000000000000
+      internalID: 6117911592762875021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 31
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b08586b9cf244c50800000000000000
+      internalID: 6648491493302829233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 31
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb6e02dbb50a5840800000000000000
+      internalID: 5213485822875954173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 31
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a51b03d24cae790800000000000000
+      internalID: -7499966531062637999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 32
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f6c0402c1d10dc0800000000000000
+      internalID: -3674425189735829638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 32
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363d7f50161a91960800000000000000
+      internalID: 7573261686484226915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 31
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cd04a9184d1b0b0800000000000000
+      internalID: -5714552799052637122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 32
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d76e9f3fe0cf73a0800000000000000
+      internalID: -6665396789687982127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 32
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9a1c945e2e2e460800000000000000
+      internalID: 7269622222942218682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 31
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1187f6d28528a4070800000000000000
+      internalID: 8091422995755530257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 33
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004f1e285fd583670800000000000000
+      internalID: 8518662004215510016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 4
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d147af6bc9e12730800000000000000
+      internalID: 3972713406278353369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NonRecyclable_Waste_UI_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 15
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b7f8b36a436e000800000000000000
+      internalID: 64797133211925327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NonRecyclable_Waste_UI_Atlas_0: 6720837584750268846
+      NonRecyclable_Waste_UI_Atlas_1: 5292050650085174343
+      NonRecyclable_Waste_UI_Atlas_10: -7981875720817102713
+      NonRecyclable_Waste_UI_Atlas_11: -5554647613541181142
+      NonRecyclable_Waste_UI_Atlas_12: -2131701100275816518
+      NonRecyclable_Waste_UI_Atlas_13: 9182020705343449987
+      NonRecyclable_Waste_UI_Atlas_14: 1610877698014132615
+      NonRecyclable_Waste_UI_Atlas_15: 6117911592762875021
+      NonRecyclable_Waste_UI_Atlas_16: 6648491493302829233
+      NonRecyclable_Waste_UI_Atlas_17: 5213485822875954173
+      NonRecyclable_Waste_UI_Atlas_18: -7499966531062637999
+      NonRecyclable_Waste_UI_Atlas_19: -3674425189735829638
+      NonRecyclable_Waste_UI_Atlas_2: 1671940796260189984
+      NonRecyclable_Waste_UI_Atlas_20: 7573261686484226915
+      NonRecyclable_Waste_UI_Atlas_21: -5714552799052637122
+      NonRecyclable_Waste_UI_Atlas_22: -6665396789687982127
+      NonRecyclable_Waste_UI_Atlas_23: 7269622222942218682
+      NonRecyclable_Waste_UI_Atlas_24: 8091422995755530257
+      NonRecyclable_Waste_UI_Atlas_25: 8518662004215510016
+      NonRecyclable_Waste_UI_Atlas_26: 3972713406278353369
+      NonRecyclable_Waste_UI_Atlas_27: 64797133211925327
+      NonRecyclable_Waste_UI_Atlas_3: -4703335776927413246
+      NonRecyclable_Waste_UI_Atlas_4: -4137966656538990721
+      NonRecyclable_Waste_UI_Atlas_5: -1066071187848337807
+      NonRecyclable_Waste_UI_Atlas_6: 6626679508707670440
+      NonRecyclable_Waste_UI_Atlas_7: -6633939388196823780
+      NonRecyclable_Waste_UI_Atlas_8: -1056665314843461882
+      NonRecyclable_Waste_UI_Atlas_9: 8930096002872283630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

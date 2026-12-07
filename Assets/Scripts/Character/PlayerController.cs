@@ -47,12 +47,15 @@ public class PlayerController : MonoBehaviour
 
     private void Awake()
     {
+        // Gets the main components used by the player.
         rb = GetComponent<Rigidbody2D>();
         collectionCollider = GetComponent<CircleCollider2D>();
 
+        // Sets the starting collection radius.
         if (collectionCollider != null)
             collectionCollider.radius = collectionRadius;
 
+        // Gets the visual components from the assigned player object.
         if (playerVisual != null)
         {
             visualStartPosition = playerVisual.localPosition;
@@ -61,21 +64,25 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
+            // Looks for the visual components in the player children.
             animator = GetComponentInChildren<Animator>();
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         }
 
+        // Uses the AudioSource attached to the player if none was assigned.
         if (walkAudioSource == null)
             walkAudioSource = GetComponent<AudioSource>();
     }
 
     private void Start()
     {
+        // Finds the manager used for visual and audio feedback.
         feedbackManager = FindAnyObjectByType<GameFeedbackManager>();
     }
 
     private void Update()
     {
+        // Stops player actions while the game is paused.
         if (Time.timeScale == 0f)
         {
             StopWalkSound();
@@ -84,21 +91,25 @@ public class PlayerController : MonoBehaviour
 
         UpdateCooldowns();
 
+        // Movement input is disabled while the player is dashing.
         if (!isDashing)
             ReadMovement();
 
         UpdateAnimation();
         UpdateWalkSound();
 
+        // Left Shift activates the dash.
         if (Input.GetKeyDown(KeyCode.LeftShift))
             TryDash();
 
+        // Space activates the visual jump.
         if (Input.GetKeyDown(KeyCode.Space))
             TryJump();
     }
 
     private void FixedUpdate()
     {
+        // The dash coroutine controls velocity while dashing.
         if (isDashing)
             return;
 
@@ -107,6 +118,7 @@ public class PlayerController : MonoBehaviour
 
     private void ReadMovement()
     {
+        // Reads horizontal and vertical movement from the keyboard.
         movement = new Vector2(
             Input.GetAxisRaw("Horizontal"),
             Input.GetAxisRaw("Vertical")
@@ -122,6 +134,7 @@ public class PlayerController : MonoBehaviour
 
         bool isMoving = movement.sqrMagnitude > 0.01f;
 
+        // Sends movement values to the Animator Blend Trees.
         animator.SetBool("IsMoving", isMoving);
         animator.SetFloat("Horizontal", Mathf.Abs(movement.x));
         animator.SetFloat("Vertical", movement.y);
@@ -132,6 +145,7 @@ public class PlayerController : MonoBehaviour
         if (spriteRenderer == null)
             return;
 
+        // Flips the sprite when the player moves left or right.
         if (movement.x > 0.01f)
             spriteRenderer.flipX = false;
         else if (movement.x < -0.01f)
@@ -143,6 +157,7 @@ public class PlayerController : MonoBehaviour
         if (walkAudioSource == null)
             return;
 
+        // Walking sound only plays during normal movement.
         bool shouldPlay =
             movement.sqrMagnitude > 0.01f &&
             !isDashing &&
@@ -161,12 +176,14 @@ public class PlayerController : MonoBehaviour
 
     private void StopWalkSound()
     {
+        // Stops the walking audio when the player is not moving.
         if (walkAudioSource != null && walkAudioSource.isPlaying)
             walkAudioSource.Stop();
     }
 
     private void UpdateCooldowns()
     {
+        // Reduces the dash and jump cooldown timers.
         if (dashCooldownTimer > 0f)
             dashCooldownTimer -= Time.deltaTime;
 
@@ -176,9 +193,11 @@ public class PlayerController : MonoBehaviour
 
     private void TryDash()
     {
+        // Prevents another dash until the cooldown is finished.
         if (isDashing || dashCooldownTimer > 0f)
             return;
 
+        // The player must be moving to perform a dash.
         if (movement.sqrMagnitude <= 0.01f)
             return;
 
@@ -192,22 +211,27 @@ public class PlayerController : MonoBehaviour
 
         StopWalkSound();
 
+        // Plays the dash animation.
         if (animator != null)
             animator.SetTrigger("Dash");
 
+        // Plays the dash feedback effect.
         feedbackManager?.PlayDashFeedback(transform.position);
 
+        // Moves the player quickly in the current direction.
         Vector2 dashDirection = movement.normalized;
         rb.linearVelocity = dashDirection * dashSpeed;
 
         yield return new WaitForSeconds(dashDuration);
 
+        // Stops the dash movement.
         rb.linearVelocity = Vector2.zero;
         isDashing = false;
     }
 
     private void TryJump()
     {
+        // Prevents jumping again before the cooldown ends.
         if (isJumping || jumpCooldownTimer > 0f)
             return;
 
@@ -224,14 +248,17 @@ public class PlayerController : MonoBehaviour
 
         StopWalkSound();
 
+        // Plays the jump animation.
         if (animator != null)
             animator.SetTrigger("Jump");
 
+        // Plays the jump feedback effect.
         if (feedbackManager != null)
             feedbackManager.PlayJumpFeedback();
 
         float elapsedTime = 0f;
 
+        // Moves only the visual object to simulate a jump.
         while (elapsedTime < jumpDuration)
         {
             elapsedTime += Time.deltaTime;
@@ -248,12 +275,14 @@ public class PlayerController : MonoBehaviour
             yield return null;
         }
 
+        // Returns the sprite to its original position.
         playerVisual.localPosition = visualStartPosition;
         isJumping = false;
     }
 
     public void IncreaseCollectionRadius(float amount)
     {
+        // Increases the area used to collect nearby objects.
         collectionRadius += amount;
 
         if (collectionCollider != null)
@@ -262,6 +291,7 @@ public class PlayerController : MonoBehaviour
 
     public void IncreaseMagnetRadius(float amount)
     {
+        // Increases the distance used by the magnet upgrade.
         magnetRadius += amount;
     }
 }

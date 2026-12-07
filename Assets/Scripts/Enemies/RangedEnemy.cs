@@ -21,12 +21,14 @@ public class RangedEnemy : MonoBehaviour
 
     private void Awake()
     {
+        // Gets the Rigidbody used for enemy movement.
         rb =
             GetComponent<Rigidbody2D>();
     }
 
     private void Start()
     {
+        // Finds the player using the Player tag.
         GameObject playerObject =
             GameObject.FindGameObjectWithTag(
                 "Player"
@@ -38,6 +40,7 @@ public class RangedEnemy : MonoBehaviour
                 playerObject.transform;
         }
 
+        // Finds the manager used for attack feedback.
         feedbackManager =
             FindAnyObjectByType<
                 GameFeedbackManager
@@ -46,17 +49,20 @@ public class RangedEnemy : MonoBehaviour
 
     private void Update()
     {
+        // Updates the attack timer and checks if the enemy can shoot.
         UpdateAttackCooldown();
         TryShoot();
     }
 
     private void FixedUpdate()
     {
+        // Controls the movement toward or away from the player.
         HandleMovement();
     }
 
     private void HandleMovement()
     {
+        // Stops the enemy if the player cannot be found.
         if (player == null)
         {
             rb.linearVelocity =
@@ -65,6 +71,7 @@ public class RangedEnemy : MonoBehaviour
             return;
         }
 
+        // Calculates the direction and distance to the player.
         Vector2 direction =
             (
                 (Vector2)player.position -
@@ -77,6 +84,7 @@ public class RangedEnemy : MonoBehaviour
                 player.position
             );
 
+        // Moves closer if the player is too far away.
         if (
             distance >
             preferredDistance +
@@ -87,6 +95,7 @@ public class RangedEnemy : MonoBehaviour
                 direction *
                 moveSpeed;
         }
+        // Moves away if the player is too close.
         else if (
             distance <
             preferredDistance -
@@ -99,6 +108,7 @@ public class RangedEnemy : MonoBehaviour
         }
         else
         {
+            // Stops when the enemy is at the preferred distance.
             rb.linearVelocity =
                 Vector2.zero;
         }
@@ -106,6 +116,7 @@ public class RangedEnemy : MonoBehaviour
 
     private void TryShoot()
     {
+        // Stops if the required references are missing.
         if (
             player == null ||
             projectilePrefab == null ||
@@ -115,6 +126,7 @@ public class RangedEnemy : MonoBehaviour
             return;
         }
 
+        // Waits until the attack cooldown is finished.
         if (
             attackCooldownRemaining >
             0f
@@ -125,18 +137,21 @@ public class RangedEnemy : MonoBehaviour
 
         Shoot();
 
+        // Restarts the attack cooldown.
         attackCooldownRemaining =
             attackCooldown;
     }
 
     private void Shoot()
     {
+        // Calculates the direction from the fire point to the player.
         Vector2 direction =
             (
                 (Vector2)player.position -
                 (Vector2)firePoint.position
             ).normalized;
 
+        // Creates the projectile at the fire point.
         GameObject projectileObject =
             Instantiate(
                 projectilePrefab,
@@ -144,6 +159,7 @@ public class RangedEnemy : MonoBehaviour
                 Quaternion.identity
             );
 
+        // Sends the shooting direction to the projectile.
         EnemyProjectile projectile =
             projectileObject
                 .GetComponent<
@@ -157,6 +173,7 @@ public class RangedEnemy : MonoBehaviour
             );
         }
 
+        // Plays the shooting feedback effect.
         if (feedbackManager != null)
         {
             feedbackManager
@@ -166,6 +183,7 @@ public class RangedEnemy : MonoBehaviour
 
     private void UpdateAttackCooldown()
     {
+        // Reduces the remaining time before the next shot.
         if (
             attackCooldownRemaining >
             0f
