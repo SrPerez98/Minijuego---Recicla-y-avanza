@@ -1,0 +1,6 @@
+PANTALLA DE CARGA - Eco-Guardian
+carga_fondo.png (1920x1080) + carga_panel_sin_texto.png (panel transparente, esquina inferior izquierda)
+rin_giro_spritesheet.png (4 cuadros 24x24 (sprite Roll_Down)) y frames_rin/ : Rin girando (Point, sin compresion). Animar a ~7 FPS en bucle.
+consejos.txt : los 20 consejos. LoadingTips.cs : muestra uno aleatorio cada 3.5 s hasta que carga el nivel.
+pantallas/ : 20 pantallas ya compuestas (por si prefieren imagen fija). carga_vista_previa.gif : demo.
+Fuente: Pixelify Sans (dialogos/fuentes/pixelify.ttf) para el texto en TextMeshPro.

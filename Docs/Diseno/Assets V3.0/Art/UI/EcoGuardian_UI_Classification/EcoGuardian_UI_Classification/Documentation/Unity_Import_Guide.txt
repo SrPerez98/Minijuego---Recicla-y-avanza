@@ -1,0 +1,28 @@
+GUIA DE IMPORTACION UNITY 2D (recomendada; NO probada en Unity)
+Todos los PNG: Texture Type Sprite (2D and UI) | Filter Mode Point (no filter) | Compression None |
+Generate Mip Maps desactivado | Alpha Is Transparency activado | Mesh Type Full Rect | Pixels Per Unit 16 (o el del proyecto).
+
+PANEL (Panel_Background.png, 266x190)
+ Sprite Mode Single. Sprite Editor > Border: Left 14, Right 14, Top 14, Bottom 14. Image Type Sliced.
+ Usar a tamano nativo o ampliarlo en multiplos de 14 px; el centro se estira y es un tono uniforme con trama sutil.
+ Areas reservadas (coordenadas nativas, origen arriba-izquierda; NO estan dibujadas en el marco):
+  - Titulo (TextMeshPro): x 14-251, y 12-35 (banda rebajada vacia; el subrayado de acento esta en y 37-38).
+  - Icono de categoria: Decor_Icon_Slot_56 en (18,46); Category_Icon (48x48) centrado dentro, en (22,50).
+  - Ejemplos: Decor_Example_Slot_30 con Waste_Examples (24x24) centrados; fila 1 en x=104,148,192 y=48; fila 2 en x=126,170 y=92.
+  - Indicadores 16x16 (Correct_Icon / Incorrect_Icon) junto a cada ejemplo o en la columna x=232.
+  - Botones: franja inferior y=150-174. Previous en x=18, Next en x=56, Continue en x=216.
+ Decor_Goo_Drip_A/B/C: se superponen al borde superior (opcional). Decor_Divider_32x4: estirar en horizontal.
+
+BOTONES
+ Button_Plate_{Normal,Hover,Pressed}: placa 32x24 SIN icono. Previous_Arrow_*, Next_Arrow_*, Continue_Chevron_*: glifos 16x16
+ en 3 estados, se colocan como Image hijo centrado sobre la placa. Usar Button > Transition: Sprite Swap en la placa y
+ cambiar el glifo con el mismo estado (o un script). El glifo Pressed ya trae el desplazamiento de 2 px de la placa.
+
+ATLAS (<Categoria>_UI_Atlas.png, 512 px de ancho, relleno 2 px)
+ Sprite Mode Multiple > Sprite Editor > Slice > Type Automatic (los sprites estan separados por transparencia),
+ Pivot Center. Las coordenadas exactas estan en Documentation/*_Rects.csv por si se prefiere cortar a mano.
+ Los PNG individuales son la fuente principal; el atlas es solo organizacion.
+
+COLORES DE CATEGORIA (clasificacion interna del juego, no el codigo oficial de Colombia)
+ Organico #36C94F | Reciclable #3296E8 | No reciclable #E84848.
+ La categoria tambien se distingue por forma (circulo, octagono, rombo en Category_Badge.png) y por icono.

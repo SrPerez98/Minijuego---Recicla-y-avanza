@@ -59,3 +59,43 @@ I learned how to integrate various Unity systems, working with scripts, prefabs,
 - Blend Trees make directional animations cleaner and easier to manage.
 - Small gameplay improvements, such as pausing on Game Over or removing old collectibles, help make the game feel more complete.
 - Testing each change separately helps avoid breaking systems that were already working.
+
+## Stage 5 contribution
+- **Specific Tasks & Contributions:** Responsible for the overall programming of the video game in C#, integrating sprites and audio assets, and gathering and assembling everything in Unity to ensure a fully functional prototype.
+- **Visual Evidence & Captures:**
+
+**Main Scene**
+
+<img width="992" height="588" alt="image" src="https://github.com/user-attachments/assets/f58ce5a9-0e57-4f00-b79e-6b22f4b2a6ac" />
+
+
+**Player Animator**
+
+<img width="845" height="323" alt="image" src="https://github.com/user-attachments/assets/d71439fa-3205-416a-b99d-5f96b694c69b" />
+
+
+**Player Inspector**
+
+<img width="420" height="884" alt="image" src="https://github.com/user-attachments/assets/685174c6-2f8c-48c5-bb40-fe4c148634d4" />
+
+
+**Boss Inspector**
+
+<img width="397" height="854" alt="image" src="https://github.com/user-attachments/assets/d3226748-fab2-4f95-b7db-1fcfe59a9e6f" />
+
+
+**Player Controller**
+
+<img width="580" height="831" alt="image" src="https://github.com/user-attachments/assets/c2d7ff15-2575-4063-b322-dc08957d0b0c" />
+
+
+**Boss Controller**
+
+<img width="1083" height="749" alt="image" src="https://github.com/user-attachments/assets/7887ff21-cc9f-46e2-be64-40f7e6cbcdcd" />
+
+<img width="1020" height="731" alt="image" src="https://github.com/user-attachments/assets/a6f23c1f-aa94-4787-9c5c-1ec168ff95b6" />
+
+
+
+- **Reflection:**
+Working as the programmer helped me understand that developing a video game is not only about writing code, but also about making different systems work together correctly. One of the biggest challenges was integrating the bosses, animations, UI, and level transitions without affecting mechanics that were already working, I learned to solve these problems by testing each change separately before integrating it into the complete game. If I started the project again, I would organize the scripts, scenes, prefabs, and animations from the beginning and document the code during development instead of leaving it for the final stage. If where the case do you need see the entire code you can see it in the GitHub repository.
